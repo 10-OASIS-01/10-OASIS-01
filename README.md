@@ -5,7 +5,7 @@
 
 - 👀 My research interests include Language Grounding, Multimodal Reasoning and Planning, LLM, Robotics, and HRI.
 - 💼 **I am currently a Research Intern at Joy Future Academy, JD.COM. Please feel free to reach out!**
-- 📫 You can reach me at: yibin.leon.liu@outlook.com, If you feel shy about starting a cold email, feel free to add my WeChat! yibinleonliu (Please briefly note your purpose when adding.)
+- 📫 You can reach me at liuyibin@stumail.neu.edu.cn, or add me on WeChat: **yibinleonliu** (Please briefly note your purpose when adding.)
 - 📖 Visit my [Personal Website](https://10-oasis-01.github.io) for more details.
 
 😊 I'm always open to potential collaborations, whether for open-source projects or research. Feel free to reach out if you'd like to have a free chat about anything!
